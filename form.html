@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students form</title>
+</head>
+<body>
+
+    
+    <h2>Student Registration Form</h2>
+
+    <form action="#" method="post">
+
+        <!-- First Name -->
+        <label for="firstName">First Name:</label><br>
+        <input type="text" id="firstName" name="firstName" required><br><br>
+
+        <!-- Last Name -->
+        <label for="lastName">Last Name:</label><br>
+        <input type="text" id="lastName" name="lastName" required><br><br>
+
+        <!-- Email -->
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <!-- Phone Number -->
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone"><br><br>
+
+        <!-- Age -->
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age"><br><br>
+
+        <!-- Gender (Radio Buttons) -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label><br>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label><br><br>
+
+        <!-- Course of Study -->
+        <label for="course">Course of Study:</label><br>
+        <select id="course" name="course">
+            <option value="Mathematics">Mathematics</option>
+            <option value="Science">Science</option>
+            <option value="History">History</option>
+            <option value="Computer Science">Computer Science</option>
+        </select><br><br>
+
+        <!-- Enrollment Date -->
+        <label for="date">Enrollment Date:</label><br>
+        <input type="date" id="date" name="date"><br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Register</button>
+
+    </form>
+
+
+    <h2>Registered Students</h2>
+
+    <table border="1">
+    <tr>
+        <th>First name</th>
+        <th>Last Name</th>
+        <th>Email Adress</th>
+        <th>Phone Number</th>
+        <th>Age</th>
+        <th>Gende</th>
+        <th>course of Study</th>
+        <th>Enrollment date</th>
+    </tr> 
+    
+     <tr>
+        <td>Basit</td>
+        <td>Coker</td>
+        <td>cokerbasit@gmail.com</td>
+        <td>07010421875</td>
+        <td>29</td>
+        <td>Male</td>
+        <td>Full stack</td>
+        <td>2026-04-15</td>
+    </tr>
+
+    <tr>
+        <td>Scholar</td>
+        <td>Dc</td>
+        <td>Scholardc@gmail.com</td>
+        <td>08185541131</td>
+        <td>25</td>
+        <td>male</td>
+        <td>Science</td>
+        <td>2025-10-19</td>
+    </tr>
+    
+</table>
+
+
+
+    
+</body>
+</html>
